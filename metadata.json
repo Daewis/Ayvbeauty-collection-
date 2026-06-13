@@ -1,0 +1,6 @@
+{
+  "name": "AY Beauty Collection",
+  "description": "A luxury beauty e-commerce experience to browse beauty products, manage a dynamic wishlist and cart, and instantly checkout via social media platforms like WhatsApp, Telegram, Instagram, and TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
